@@ -18,7 +18,7 @@ Muchas veces al usar recipientes como pocillos u ollas desconocemos sus temperat
 
 Es así que surge la idea de un pocillo termosensible, capaz de indicar con exactitud los grados a los cuales está el contenido del mismo, con el fin de exponerle la información al usuario y este se mantenga precavido. En un primer plano, la idea es aplicada a un pocillo de cerámica porque es uno de los elementos que se usan con más frecuencia a la hora de ingerir bebidas, sin embargo, en un futuro se podría desarrollar el proyecto en diferentes contextos como ollas, calderos, o incluso máquinas de producción industrial.
 
-## En el siguiente póster se encontrarán los diferentes aspectos generales de nuestra idea: 
+## Poster con conceptos generales del proyecto: 
 
 ![Póster_PT pptx](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/c20fc144-a9f6-4ced-8acf-96a57cac8f4f)
 

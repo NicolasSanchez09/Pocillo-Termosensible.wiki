@@ -24,10 +24,11 @@ Durante el proceso de fabricación del prototipo, hubo bastantes errores y cosas
 
 ### _Fotografía de la PCB ya fabricada_
 
-![IMG-20231123-WA0089](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/fa436680-37a6-4dcf-b55f-7543736cc6df)
+![IMG-20231123-WA0089](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/c44492d0-922a-436e-a9ea-0b9d869c98db)
 
 ### _Imagen de la PCB con todos los componentes soldados_
 
-![IMG-20231123-WA0090](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/1b6c07f8-5ac2-4c54-b92d-7ed0ee3aecef)
+![IMG-20231123-WA0090](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/4e31173b-6135-486b-85a5-709c44a34c7d)
+
 
 

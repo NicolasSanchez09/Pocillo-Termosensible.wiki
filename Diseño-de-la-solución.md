@@ -22,4 +22,4 @@ Este es el diagrama más fácil de entender, pues solamente enuncia las interacc
 
 A continuación, diagrama de flujo del proyecto:
 
-![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/8b63bcb4-35f6-4ca8-90f8-a00360041176)
+![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/948491b8-733c-4755-800a-b0669bc3f300)

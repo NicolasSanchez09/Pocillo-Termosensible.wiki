@@ -15,3 +15,11 @@ En este diagrama, se define qué tecnología o componente eléctrico será el ut
 A continuación, diagrama tecnológico del proyecto:
 
 ![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/af83e373-36f3-477a-ae69-6d2abd35226b)
+
+## _Diagrama de flujo general del proyecto_
+
+Este es el diagrama más fácil de entender, pues solamente enuncia las interacciones del usuario con el prototipo y sus respectivas reacciones.
+
+A continuación, diagrama de flujo del proyecto:
+
+![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/8b63bcb4-35f6-4ca8-90f8-a00360041176)

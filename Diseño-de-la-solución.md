@@ -1,6 +1,6 @@
 # _**Diseño de la solución y sus distintas fases**_
 
-## _Diagramas de caja negra_
+## _Diagrama de caja negra_
 
 El diagrama de caja negra fue una herramienta muy útil a la hora de querer definir qué hacía el producto, es un diagrama en el que se enuncian las principales rutas de información que va a seguir electrónicamente el dispositivo, sabiendo qué ruta siguen y qué funciones están destinadas a cumplir dichas rutas, se puede llegar a definir de manera más sencilla las tecnologías que harán falta.
 

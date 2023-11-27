@@ -8,3 +8,26 @@ Para poder llevar a cabo la tarea de realizar la PCB, primero fue necesario ente
 
 En este diagrama se evidencia cómo están conectados todos los componentes para el correcto funcionamiento del dispositivo, además de los diferentes voltajes manejados y los pines específicos utilizados en la esp32.
 
+# _Acerca de la PCB_
+
+## _Primer intento de la PCB_
+
+Durante el proceso de fabricación del prototipo, hubo bastantes errores y cosas por corregir, entre ellas la PCB, a pesar de recibir el visto bueno por parte del profesor, y no obtener ningún error en el programa Kicad, al conectar la PCB con todos los componentes y agregar la esp32, esta última marcaba un error de ejecución, indicando que el circuito no estaba cerrado completamente. a continuación, adjunto todos los archivos referentes a esta primera PCB, que a pesar de no funcionar para el proyecto, nos dejó varias enseñanzas.
+
+### _Ruteo de la PCB_
+
+![Imagen de WhatsApp 2023-11-26 a las 21 16 41_c5739c71](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/a3d5b263-f876-413d-97ba-8a8cae0bc681)
+
+### _Imagen 3D de la PCB_
+
+![3d demo](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/7ec63265-f313-47cf-b7bd-ad8aec8d5288)
+
+### _Fotografía de la PCB ya fabricada_
+
+![IMG-20231123-WA0089](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/fa436680-37a6-4dcf-b55f-7543736cc6df)
+
+### _Imagen de la PCB con todos los componentes soldados_
+
+![IMG-20231123-WA0090](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/1b6c07f8-5ac2-4c54-b92d-7ed0ee3aecef)
+
+

@@ -12,7 +12,7 @@ Estos diagramas son bastante sencillos, ya que expresan el funcionamiento de cad
 
 ![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/3b11ea1c-4651-4e20-a951-13bdfb2880d2)
 
-### Diagrama de flujo de la sonada:
+### Diagrama de flujo de la sonda:
 
 ![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/d8fb2085-076f-4c09-b163-1814c6ecbe39)
 

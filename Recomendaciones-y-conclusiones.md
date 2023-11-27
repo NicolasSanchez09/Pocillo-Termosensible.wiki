@@ -12,3 +12,4 @@
 
 5. Es muy importante saber el modelo exacto de los componentes adquiridos y utilizados, para saber bien cómo programarlos y en qué pines deben ir conectados, desconocer estos detalles básicos puede ser la diferencia entre una esp32 funcional y una quemada.
 
+6. A la hora de descartar un componente o asegurar que no funciona correctamente, es primordial asegurarnos de que no funciona y encontrar un por qué.Como se mencionó en esta wiki, estuvimos a punto de descartar por completo la primera PCB, cuando la solución del problema era bastante más simple que eso.

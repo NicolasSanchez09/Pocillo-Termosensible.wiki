@@ -30,5 +30,21 @@ Durante el proceso de fabricación del prototipo, hubo bastantes errores y cosas
 
 ![IMG-20231123-WA0090](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/4e31173b-6135-486b-85a5-709c44a34c7d)
 
+## _PCB 2.0 más eléctrica que nunca_
 
+El segundo intento de la PCB se llevó a cabo en los últimos momentos disponibles para presentar el proyecto, requirió un esfuerzo sobrehumano para poder realizar nuevamente todo el ruteo y las conexiones, pero se realizaron pequeñas correcciones y se dejaron de lado diferentes elementos que complicaban de manera innecesaria la PCB. A continuación, adjunto muestras de las diferentes etapas de creación de la nueva y mejorada PCB.
+
+### _Ruteo de la segunda PCB_
+
+![Imagen de WhatsApp 2023-11-26 a las 20 38 37_ceea4f1f](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/aeef0cc8-72cd-4558-9293-32f16d08efdc)
+
+### _Diseño 3D de la segunda PCB_
+
+![Imagen de WhatsApp 2023-11-26 a las 20 43 27_78cabb74](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/b1d97ffc-86cc-4cff-8702-a4815e232dba)
+
+### _Fotografía de la segunda PCB ya fabricada_
+
+### _Imagen de la segunda PCB con todos los componentes soldados_
+
+### _Fotografía de la segunda PCB con los sensores conectados y funcionando_
 

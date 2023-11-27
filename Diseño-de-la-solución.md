@@ -14,4 +14,4 @@ En este diagrama, se define qué tecnología o componente eléctrico será el ut
 
 A continuación, diagrama tecnológico del proyecto:
 
-![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/6eea7fe7-8e12-43a7-a52d-516bda50cb65)
+![image](https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/af83e373-36f3-477a-ae69-6d2abd35226b)

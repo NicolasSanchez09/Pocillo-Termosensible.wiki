@@ -6,7 +6,13 @@ La problemática a solucionar fue, principalmente, prevenir los daños causados 
 
 ## _Objetivos_
 
-El principal objetivo del proyecto era aprender las distintas herramientas necesarias para llevarlo a cabo. Nuestro proyecto nunca dejó de ser un ejercicio académico, aunque no por ello dejamos de lado la pasión que nos despertó ser capaces de llevarlo a cabo y afrontar de manera fructífera los inconvenientes que se nos interpusieron en el camino. Además, a medida que avanzábamos nos dimos cuenta de algo que se volvió una motivación fundamental para seguir adelante, y por ende un objetivo: demostrar que la tecnología no vino sólo a solucionar las grandes dificultades de la vida. Estamos en una era en la que la tecnología está lo suficientemente avanzada como para dar soluciones a problemáticas que, a pesar de parecer insignificantes o pequeñas, son afectaciones de sencilla solución, nuestro objetivo principal se convirtió en poder dar solución de manera sencilla a problemas sencillos, pero que no dejan de ser problemas, y además, motivar a las personas a buscar soluciones tecnológicas para cualquier pequeño inconveniente y así hacer de su vida algo más llevadero.
+1. Familiarizarse con herramientas de diseño electrónico para desarrollar la PCB del proyecto.
+
+2. Aprender la actualización de repositorios para ir exponiendo todos los avances alcanzados durante el semestre.
+
+3. Exhibir que la tecnología no solo aborda grandes dificultades, sino que también puede resolver problemas aparentemente pequeños pero significativos en la vida diaria.
+
+4. Inspirar a las personas a explorar soluciones tecnológicas para pequeños inconvenientes, fomentando la idea de hacer sus vidas más llevaderas mediante la aplicación creativa de la tecnología.
 
 ## _Alcance del proyecto_
 

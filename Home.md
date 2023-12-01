@@ -28,4 +28,4 @@ Es así que surge la idea de un pocillo termosensible, capaz de indicar con exac
 
 ## _Video del proyecto:_
 
-https://www.youtube.com/watch?v=N_XdGMYJpts&t
+<https://www.youtube.com/watch?v=N_XdGMYJpts&t>

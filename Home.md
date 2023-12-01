@@ -30,4 +30,6 @@ Es así que surge la idea de un pocillo termosensible, capaz de indicar con exac
 
 <https://www.youtube.com/watch?v=N_XdGMYJpts&t>
 
+https://github.com/NicolasSanchez09/Pocillo-Termosensible/assets/145825532/b67a75c9-f366-47a4-83f8-adee0495bb62
+
 
